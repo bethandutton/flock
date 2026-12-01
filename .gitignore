@@ -26,3 +26,12 @@ CLAUDE.md
 .idea/
 .vscode/
 *.swp
+
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.tfstate
+*.tfstate.*
+tfplan
